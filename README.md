@@ -41,4 +41,4 @@ Linux · Microsoft Azure (AZ-900) · AWS Cloud Practitioner · Azure AI (AI-103)
 - Diploma in Software, CAFAS Mamfe (2010)
 
 ## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/pauline-enow-854151153/) · esakenongpauline@gmail.com
+[LinkedIn](https://www.linkedin.com/in/pauline-enow-854151153/) · paulineenow70@gmail.com
