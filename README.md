@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=2348C5&height=180&section=header&text=Hi,%20I'm%20Pauline%20Enow&fontColor=ffffff&fontSize=42&desc=Finance%20Professional%20→%20AI%20%26%20Data%20Developer&descAlignY=72&descSize=18)
+![header](https://capsule-render.vercel.app/api?type=waving&color=1E3A5F&height=180&section=header&text=Hi,%20I'm%20Pauline%20Enow&fontColor=ffffff&fontSize=42&desc=Finance%20Professional%20→%20AI%20%26%20Data%20Developer&descAlignY=72&descSize=18)
 
 📍 Yaoundé, Cameroon  
 🎯 Open to AI / Data roles, remote or hybrid  
@@ -30,11 +30,11 @@ I spent **12 years in accounting, financial operations and treasury** at Guinnes
 ![RAG](https://img.shields.io/badge/RAG-8E44AD?style=for-the-badge)
 
 ## 💰 Finance
-![Treasury](https://img.shields.io/badge/Treasury%20%26%20Cash%20Flow-2348C5?style=for-the-badge)
-![Close](https://img.shields.io/badge/Month--end%20Close-2348C5?style=for-the-badge)
-![Reconciliations](https://img.shields.io/badge/Reconciliations-2348C5?style=for-the-badge)
-![Controls](https://img.shields.io/badge/Internal%20Controls-2348C5?style=for-the-badge)
-![Budgeting](https://img.shields.io/badge/Budgeting%20%26%20Variance-2348C5?style=for-the-badge)
+![Treasury](https://img.shields.io/badge/Treasury%20%26%20Cash%20Flow-1E3A5F?style=for-the-badge)
+![Close](https://img.shields.io/badge/Month--end%20Close-1E3A5F?style=for-the-badge)
+![Reconciliations](https://img.shields.io/badge/Reconciliations-1E3A5F?style=for-the-badge)
+![Controls](https://img.shields.io/badge/Internal%20Controls-1E3A5F?style=for-the-badge)
+![Budgeting](https://img.shields.io/badge/Budgeting%20%26%20Variance-1E3A5F?style=for-the-badge)
 ![Excel](https://img.shields.io/badge/Advanced%20Excel-217346?style=for-the-badge)
 ![Sage](https://img.shields.io/badge/Sage-00D639?style=for-the-badge)
 ![QuickBooks](https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge)
@@ -60,6 +60,6 @@ I spent **12 years in accounting, financial operations and treasury** at Guinnes
 
 ## 📫 Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pauline-enow-854151153/)
-[![Email](https://img.shields.io/badge/pauline70%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pauline70@gmail.com)
+[![Email](https://img.shields.io/badge/paulineenow70%40gmail.com-1E3A5F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paulineenow70@gmail.com)
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=2348C5&height=100&section=footer)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=1E3A5F&height=100&section=footer)
